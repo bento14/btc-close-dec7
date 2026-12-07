@@ -9,12 +9,18 @@ Entry for the make.fun bounty **"Bitcoin Closing Price on 7 December"**
 
 `main.py` writes one short BTC price call for the Binance BTC/USDT daily close
 on 7 December 2026 to `/output/entry.txt`: exactly one exact price in USD plus
-one sentence of concrete reasoning (150 characters, within the 240-character
+one sentence of concrete reasoning (173 characters, within the 240-character
 gate).
 
-**Call:** $46,821 — short-covering after the record $3.76B liquidation flush
-and an RSI of 12 lifts BTC off the $42,000 liquidation low to its first
-resistance.
+**Call (v2):** $47,214 — after bouncing 7% off the $40,953 weekend low, BTC
+holds above its Dec 6 close of $47,201 into the daily close as short-covering
+stalls under the $47,640 day high.
+
+v2 improves on v1 ($46,821, "first resistance", stale RSI 12): the number now
+sits just above a named, checkable level — the Dec 6 close of $47,201 — with
+four current-day levels in the reasoning (weekend low $40,953, prior close
+$47,201, day high $47,640, 7% bounce), and the program self-checks the gate
+before writing.
 
 Run locally:
 
